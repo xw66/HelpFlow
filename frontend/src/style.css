@@ -1,0 +1,29 @@
+:root {
+  font-family: "Instrument Sans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: #172822;
+  background: #f4f6f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --accent: #18704f;
+  --muted: #596a62;
+  --line: #dfe7e1;
+  --el-color-primary: #18704f;
+  --el-color-primary-light-3: #4d9379;
+  --el-color-primary-light-5: #79ae99;
+  --el-color-primary-light-7: #a5c9ba;
+  --el-color-primary-light-8: #c9ded5;
+  --el-color-primary-light-9: #edf5f0;
+  --el-color-primary-dark-2: #105a3f;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+a { color: inherit; }
+button, input, textarea { font: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.page-header { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+.page-header h1 { margin: 0; font-size: clamp(26px, 3vw, 36px); letter-spacing: -.04em; }
+.page-header p { margin: 6px 0 0; color: var(--muted); }
+.surface { border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: clamp(14px, 2vw, 25px); }
+

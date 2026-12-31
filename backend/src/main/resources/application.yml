@@ -1,0 +1,56 @@
+spring:
+  application:
+    name: helpflow
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/helpflow?connectionTimeZone=UTC&forceConnectionTimeZoneToSession=true}
+    username: ${SPRING_DATASOURCE_USERNAME:helpflow}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+  data:
+    redis:
+      connect-timeout: 2s
+      timeout: 2s
+  mvc:
+    problemdetails:
+      enabled: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
+  task:
+    scheduling:
+      pool:
+        size: 2
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    arg-name-based-constructor-auto-mapping: true
+    default-statement-timeout: 5
+helpflow:
+  rocketmq:
+    nameserver: ${HELP_FLOW_ROCKETMQ_NAMESERVER:localhost:9876}
+  auth:
+    jwt-secret: ${JWT_SECRET:}
+    demo-password: ${DEMO_PASSWORD:}
+  ai:
+    provider: ${AI_PROVIDER:MOCK}
+    base-url: ${AI_BASE_URL:https://api.openai.com}
+    api-key: ${AI_API_KEY:}
+    chat-model: ${AI_CHAT_MODEL:}
+    embedding-model: ${AI_EMBEDDING_MODEL:}
+    timeout: ${AI_TIMEOUT:30s}
+    max-tokens: ${AI_MAX_TOKENS:1200}
+  knowledge:
+    elasticsearch-url: ${HELP_FLOW_ELASTICSEARCH_URL:http://localhost:9200}
+    chunk-size: ${KNOWLEDGE_CHUNK_SIZE:700}
+    chunk-overlap: ${KNOWLEDGE_CHUNK_OVERLAP:100}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+logging:
+  pattern:
+    level: "%5p [rid:%X{requestId:-}]"

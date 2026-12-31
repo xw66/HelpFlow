@@ -1,0 +1,1003 @@
+{
+  "evaluatedAt": "2026-11-25T07:08:24.585Z",
+  "mode": "MOCK",
+  "datasetVersion": "helpflow-zh-1",
+  "recordId": 1,
+  "ragCases": 50,
+  "agentCases": 30,
+  "metrics": {
+    "recallAt5": 0.9,
+    "mrrAt10": 0.9,
+    "citationCompleteness": 0.9,
+    "toolCallSuccessRate": 0.933333,
+    "toolParameterAccuracy": 1,
+    "toolPlanExactMatch": 1,
+    "ragSearchP50Ms": 31.09,
+    "ragSearchP95Ms": 46.74,
+    "ragAnswerP50Ms": 31.22,
+    "ragAnswerP95Ms": 42.49,
+    "agentP50Ms": 46.32,
+    "agentP95Ms": 54.34,
+    "listP50Ms": 14.43,
+    "listP95Ms": 18.2,
+    "listSamples": 80,
+    "tokens": null,
+    "usageSamples": 0,
+    "failedRequests": 0
+  },
+  "rag": [
+    {
+      "topic": "shipping",
+      "question": "付款后多久发货？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 40.02,
+      "answerMs": 38.4
+    },
+    {
+      "topic": "shipping",
+      "question": "跨仓调拨导致订单什么时候寄出？",
+      "rank": 0,
+      "cited": false,
+      "searchMs": 33.01,
+      "answerMs": 27.24
+    },
+    {
+      "topic": "shipping",
+      "question": "为什么没有运单编号？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 37.78,
+      "answerMs": 42.49
+    },
+    {
+      "topic": "shipping",
+      "question": "怎么查询承运商和物流状态？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.68,
+      "answerMs": 31.99
+    },
+    {
+      "topic": "shipping",
+      "question": "节日高峰发货延迟，客服如何跟踪？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.69,
+      "answerMs": 34.51
+    },
+    {
+      "topic": "refund",
+      "question": "签收多久能申请退货？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 50.54,
+      "answerMs": 36.96
+    },
+    {
+      "topic": "refund",
+      "question": "退货申请需要准备什么？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 32.46,
+      "answerMs": 49.29
+    },
+    {
+      "topic": "refund",
+      "question": "退款是否一定要人工审批？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 53.14,
+      "answerMs": 39.59
+    },
+    {
+      "topic": "refund",
+      "question": "退回商品入库后怎么处理退款？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 40.22,
+      "answerMs": 44.71
+    },
+    {
+      "topic": "refund",
+      "question": "已使用商品能退货退款吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 46.74,
+      "answerMs": 30.71
+    },
+    {
+      "topic": "account",
+      "question": "企业账号怎么登录？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.87,
+      "answerMs": 41.9
+    },
+    {
+      "topic": "account",
+      "question": "忘记密码找谁重置？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 28.31,
+      "answerMs": 29.7
+    },
+    {
+      "topic": "account",
+      "question": "登录提示账号限流怎么办？",
+      "rank": 0,
+      "cited": false,
+      "searchMs": 28.13,
+      "answerMs": 32.47
+    },
+    {
+      "topic": "account",
+      "question": "账号被管理员停用后旧会话还能用吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 28.81,
+      "answerMs": 31.97
+    },
+    {
+      "topic": "account",
+      "question": "登录时需要填写企业标识吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.61,
+      "answerMs": 30.93
+    },
+    {
+      "topic": "invoice",
+      "question": "付款后如何申请电子发票？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.88,
+      "answerMs": 30.63
+    },
+    {
+      "topic": "invoice",
+      "question": "企业发票需要统一社会信用代码吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 32.17,
+      "answerMs": 30.87
+    },
+    {
+      "topic": "invoice",
+      "question": "发票多久会发到邮箱？",
+      "rank": 0,
+      "cited": false,
+      "searchMs": 26.87,
+      "answerMs": 30.08
+    },
+    {
+      "topic": "invoice",
+      "question": "发票抬头写错如何红冲重开？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 34.09,
+      "answerMs": 29.19
+    },
+    {
+      "topic": "invoice",
+      "question": "收到的电子发票需要打印吗？",
+      "rank": 0,
+      "cited": false,
+      "searchMs": 29.09,
+      "answerMs": 35.28
+    },
+    {
+      "topic": "subscription",
+      "question": "套餐订阅周期怎么计算？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 28.58,
+      "answerMs": 22.55
+    },
+    {
+      "topic": "subscription",
+      "question": "到期前续费延长多久？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 23.38,
+      "answerMs": 32.16
+    },
+    {
+      "topic": "subscription",
+      "question": "套餐升级如何计费？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.97,
+      "answerMs": 22.34
+    },
+    {
+      "topic": "subscription",
+      "question": "关闭自动续费之后还能用吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 36.94,
+      "answerMs": 30.54
+    },
+    {
+      "topic": "subscription",
+      "question": "哪里确认当前套餐订阅到期日？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 29.1,
+      "answerMs": 34.68
+    },
+    {
+      "topic": "privacy",
+      "question": "企业租户隔离如何保护业务数据？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.78,
+      "answerMs": 29.43
+    },
+    {
+      "topic": "privacy",
+      "question": "客户能看别人的会话吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 29.69,
+      "answerMs": 28.93
+    },
+    {
+      "topic": "privacy",
+      "question": "成员角色权限由谁配置？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 33.21,
+      "answerMs": 31.65
+    },
+    {
+      "topic": "privacy",
+      "question": "员工知识文档对客户可见吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.33,
+      "answerMs": 31.22
+    },
+    {
+      "topic": "privacy",
+      "question": "怎样让本企业客户检索知识库文档？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 19.99,
+      "answerMs": 22.79
+    },
+    {
+      "topic": "warranty",
+      "question": "硬件保修多长时间？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 33.8,
+      "answerMs": 30.31
+    },
+    {
+      "topic": "warranty",
+      "question": "申请维修要提供硬件序列号吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.97,
+      "answerMs": 30.46
+    },
+    {
+      "topic": "warranty",
+      "question": "人为损坏是否在保修内？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.9,
+      "answerMs": 27.98
+    },
+    {
+      "topic": "warranty",
+      "question": "如何查维修进度？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.34,
+      "answerMs": 33.7
+    },
+    {
+      "topic": "warranty",
+      "question": "保修期限从签收日还是下单日开始？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.99,
+      "answerMs": 30.45
+    },
+    {
+      "topic": "export",
+      "question": "谁能导出业务统计？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 32.18,
+      "answerMs": 31.49
+    },
+    {
+      "topic": "export",
+      "question": "CSV 导出文件使用什么编码？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 26.27,
+      "answerMs": 32.69
+    },
+    {
+      "topic": "export",
+      "question": "导出支持日期范围筛选吗？",
+      "rank": 0,
+      "cited": false,
+      "searchMs": 31.7,
+      "answerMs": 33.1
+    },
+    {
+      "topic": "export",
+      "question": "临时下载链接过期怎么办？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.78,
+      "answerMs": 33
+    },
+    {
+      "topic": "export",
+      "question": "数据导出之后在哪里下载？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.09,
+      "answerMs": 33.09
+    },
+    {
+      "topic": "integration",
+      "question": "API 集成如何传 Bearer 令牌？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 25.95,
+      "answerMs": 32.89
+    },
+    {
+      "topic": "integration",
+      "question": "请求太多为什么返回 HTTP 429？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.17,
+      "answerMs": 28.29
+    },
+    {
+      "topic": "integration",
+      "question": "遇到限流怎么读取 Retry-After？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.66,
+      "answerMs": 27.07
+    },
+    {
+      "topic": "integration",
+      "question": "如何用 X-Request-Id 排查集成问题？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 33.47,
+      "answerMs": 28.73
+    },
+    {
+      "topic": "integration",
+      "question": "令牌应放在 Authorization 请求头吗？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.73,
+      "answerMs": 33.96
+    },
+    {
+      "topic": "sla",
+      "question": "P1 工单的 SLA 时限是多少？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.6,
+      "answerMs": 30.39
+    },
+    {
+      "topic": "sla",
+      "question": "P3 工单多久超时？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.17,
+      "answerMs": 30.66
+    },
+    {
+      "topic": "sla",
+      "question": "SLA 从工单创建还是分配开始？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 31.33,
+      "answerMs": 31.66
+    },
+    {
+      "topic": "sla",
+      "question": "工单超时后会发什么提醒？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 27.96,
+      "answerMs": 33.22
+    },
+    {
+      "topic": "sla",
+      "question": "超时工单没有负责人时通知谁？",
+      "rank": 1,
+      "cited": true,
+      "searchMs": 30.2,
+      "answerMs": 19.47
+    }
+  ],
+  "agent": [
+    {
+      "case": "shipment",
+      "question": "查订单 10086 的发货进度",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "calls": 3,
+      "successes": 3,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 46.32
+    },
+    {
+      "case": "shipment",
+      "question": "订单号是 10086，物流到哪里了？",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "calls": 3,
+      "successes": 3,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 46.48
+    },
+    {
+      "case": "shipment",
+      "question": "帮我看看订单编号 10086 有没有寄出",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "calls": 3,
+      "successes": 3,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 49.11
+    },
+    {
+      "case": "shipment",
+      "question": "订单：10086 等了三天了",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "calls": 3,
+      "successes": 3,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 42.96
+    },
+    {
+      "case": "shipment",
+      "question": "订单#10086 的发货记录是什么？",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge"
+      ],
+      "calls": 3,
+      "successes": 3,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 47.03
+    },
+    {
+      "case": "refund-policy",
+      "question": "退款有哪些限制？",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 44.12
+    },
+    {
+      "case": "refund-policy",
+      "question": "帮我查一下企业退款规则",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 47.91
+    },
+    {
+      "case": "refund-policy",
+      "question": "退款是否需要客服审批？",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 42.28
+    },
+    {
+      "case": "refund-policy",
+      "question": "我想了解退款申请流程",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 46.42
+    },
+    {
+      "case": "refund-policy",
+      "question": "退货之后什么时候退款？",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 47.36
+    },
+    {
+      "case": "history",
+      "question": "帮我查询历史工单",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 45.46
+    },
+    {
+      "case": "history",
+      "question": "我以前的历史工单有哪些？",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 47.28
+    },
+    {
+      "case": "history",
+      "question": "查看我的历史工单处理结果",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 48.03
+    },
+    {
+      "case": "history",
+      "question": "最近的历史工单是否处理完成？",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 37.03
+    },
+    {
+      "case": "history",
+      "question": "检查一下我的历史工单状态",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "queryHistoryTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 0,
+      "parameterPasses": 0,
+      "latencyMs": 37.21
+    },
+    {
+      "case": "order-policy",
+      "question": "订单 10086 还没发货，退款规则是什么？",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 4,
+      "successes": 4,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 59.53
+    },
+    {
+      "case": "order-policy",
+      "question": "请核实订单号 10086，顺便查退款条件",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 4,
+      "successes": 4,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 52.06
+    },
+    {
+      "case": "order-policy",
+      "question": "订单编号是 10086，能否申请退款？",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 4,
+      "successes": 4,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 45.33
+    },
+    {
+      "case": "order-policy",
+      "question": "订单 10086 包裹在哪，退款要审批吗？",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 4,
+      "successes": 4,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 54.34
+    },
+    {
+      "case": "order-policy",
+      "question": "订单：10086 未收到，看看退款流程",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "actual": [
+        "queryOrder",
+        "queryLogistics",
+        "searchKnowledge",
+        "queryRefundPolicy"
+      ],
+      "calls": 4,
+      "successes": 4,
+      "parameterChecks": 2,
+      "parameterPasses": 2,
+      "latencyMs": 48.08
+    },
+    {
+      "case": "unknown-order",
+      "question": "看看订单 99973",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "calls": 2,
+      "successes": 1,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 33.05
+    },
+    {
+      "case": "unknown-order",
+      "question": "订单号 99973 为什么未发货",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "calls": 2,
+      "successes": 1,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 35.56
+    },
+    {
+      "case": "unknown-order",
+      "question": "请查询订单编号 99973",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "calls": 2,
+      "successes": 1,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 44.95
+    },
+    {
+      "case": "unknown-order",
+      "question": "订单#99973 的物流信息",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "calls": 2,
+      "successes": 1,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 48.11
+    },
+    {
+      "case": "unknown-order",
+      "question": "帮我找订单：99973 的进度",
+      "status": "COMPLETED",
+      "expected": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "actual": [
+        "queryOrder",
+        "searchKnowledge"
+      ],
+      "calls": 2,
+      "successes": 1,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 41.13
+    },
+    {
+      "case": "handoff",
+      "question": "帮我建工单，我的问题还没解决",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 52.1
+    },
+    {
+      "case": "handoff",
+      "question": "我的软件不能登录，请创建工单",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 45.4
+    },
+    {
+      "case": "handoff",
+      "question": "收到错误通知了，麻烦转人工",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 48.82
+    },
+    {
+      "case": "handoff",
+      "question": "请创建工单，请客服检查数据导出问题",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 45.18
+    },
+    {
+      "case": "handoff",
+      "question": "发票抬头写错，请帮我建工单",
+      "status": "COMPLETED",
+      "expected": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "actual": [
+        "searchKnowledge",
+        "createTicket"
+      ],
+      "calls": 2,
+      "successes": 2,
+      "parameterChecks": 1,
+      "parameterPasses": 1,
+      "latencyMs": 45.23
+    }
+  ],
+  "failures": []
+}

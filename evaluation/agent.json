@@ -1,0 +1,14 @@
+[
+  { "case": "shipment", "tools": ["queryOrder", "queryLogistics", "searchKnowledge"], "order": "10086",
+    "questions": ["查订单 10086 的发货进度", "订单号是 10086，物流到哪里了？", "帮我看看订单编号 10086 有没有寄出", "订单：10086 等了三天了", "订单#10086 的发货记录是什么？"] },
+  { "case": "refund-policy", "tools": ["searchKnowledge", "queryRefundPolicy"],
+    "questions": ["退款有哪些限制？", "帮我查一下企业退款规则", "退款是否需要客服审批？", "我想了解退款申请流程", "退货之后什么时候退款？"] },
+  { "case": "history", "tools": ["searchKnowledge", "queryHistoryTicket"],
+    "questions": ["帮我查询历史工单", "我以前的历史工单有哪些？", "查看我的历史工单处理结果", "最近的历史工单是否处理完成？", "检查一下我的历史工单状态"] },
+  { "case": "order-policy", "tools": ["queryOrder", "queryLogistics", "searchKnowledge", "queryRefundPolicy"], "order": "10086",
+    "questions": ["订单 10086 还没发货，退款规则是什么？", "请核实订单号 10086，顺便查退款条件", "订单编号是 10086，能否申请退款？", "订单 10086 包裹在哪，退款要审批吗？", "订单：10086 未收到，看看退款流程"] },
+  { "case": "unknown-order", "tools": ["queryOrder", "searchKnowledge"], "order": "99973",
+    "questions": ["看看订单 99973", "订单号 99973 为什么未发货", "请查询订单编号 99973", "订单#99973 的物流信息", "帮我找订单：99973 的进度"] },
+  { "case": "handoff", "tools": ["searchKnowledge", "createTicket"], "write": true,
+    "questions": ["帮我建工单，我的问题还没解决", "我的软件不能登录，请创建工单", "收到错误通知了，麻烦转人工", "请创建工单，请客服检查数据导出问题", "发票抬头写错，请帮我建工单"] }
+]

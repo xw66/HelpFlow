@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+target/
+*.tsbuildinfo
+*.log
+coverage/
+playwright-report/
+test-results/
+.idea/
+.vscode/
+*.env
+docs/*-项目面试指南.md
+docs/*-项目简历描述.md
